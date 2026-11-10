@@ -1,0 +1,358 @@
+Adobe Experience Manager Forms Web Services XXE
+Akamai CloudTest XXE
+Apache mod_proxy Unix domain socket SSRF
+Apache OFBiz cus-obj Remote Code Execution
+Apache OFBiz SSRF
+Apache OFBiz SSRF (2)
+Apache Superset Jinja Information Disclosure (context)
+Apache Superset Jinja Information Disclosure (database)
+Apache Superset Jinja Information Disclosure (env)
+Apache Superset Jinja Information Disclosure (query)
+Apache Superset Jinja Information Disclosure (schema)
+Apache Tomcat Request Smuggling
+Apache Traffic Server Invalid Scheme Request Smuggling
+Astro Framework SSRF
+Atlassian Jira SSRF
+Attempt to access to local files
+Browser Basic Authentication Phishing attempt
+CDATA injection attempt 1
+cfinternaldebug access
+Cisco Unified Communications Manager SSRF
+Content-Disposition RFD (bat) (Parameter)
+Content-Disposition RFD (bat) (URI)
+Content-Disposition RFD (cmd) (Parameter)
+Content-Disposition RFD (cmd) (URI)
+Content-Disposition RFD (hta) (Parameter)
+Content-Disposition RFD (hta) (URI)
+Content-Disposition RFD (jse) (Parameter)
+Content-Disposition RFD (jse) (URI)
+Content-Disposition RFD (sh) (Parameter)
+Content-Disposition RFD (sh) (URI)
+Content-Disposition RFD (vbe) (Parameter)
+Content-Disposition RFD (vbe) (URI)
+Content-Disposition RFD (vbs) (Parameter)
+Content-Disposition RFD (vbs) (URI)
+Content-Disposition RFD (wsf) (Parameter)
+Content-Disposition RFD (wsf) (URI)
+ConvertPlus Plugin cp_set_user Privilege Escalation
+Couchbase diag/eval Remote Code Execution
+Deprecated WS-Routing Request
+dict:// protocol scheme injection (Header)
+dict:// protocol scheme injection (Parameter)
+Executable code file upload
+External entity DOCTYPE injection attempt
+External entity DOCTYPE injection attempt (Parameter)
+External entity DOCTYPE injection attempt (PUBLIC)
+External entity DOCTYPE injection attempt (PUBLIC) (Parameter)
+form_data.Js HTTP Parameter Pollution
+ftp:// protocol scheme injection (Header)
+ftp:// protocol scheme injection (Parameter)
+GeoServer XML External Entity Injection
+Ghostscript .definemodifiedfont memory corruption
+Grafana Open Redirect
+Hoppscotch Open Redirect
+HTTP Desync Attack Attempt
+HTTP/2 Desync Attack Attempt
+IceWarp Open Redirect
+Ivanti SAML Component SSRF
+Jellyfin SSRF
+Jira Mobile Plugin SSRF
+libuv SSRF
+LobeHub LobeChat SSRF
+localhost IPv6 URL evasion - [::01]/ (Header)
+localhost IPv6 URL evasion - [::01]/ (Parameter)
+localhost IPv6 URL found - http://::1/ (Header)
+localhost IPv6 URL found - http://::1/ (Parameter)
+Localhost SSRFmap tool evasion (0.0.0.0) (Host header)
+Localhost SSRFmap tool evasion (0.0.0.0) (Parameter)
+Localhost SSRFmap tool evasion (0.0.0.0) (URI)
+Localhost SSRFmap tool evasion (0177.00.00.01) (Host header)
+Localhost SSRFmap tool evasion (0177.00.00.01) (Parameter)
+Localhost SSRFmap tool evasion (0177.00.00.01) (URI)
+Localhost SSRFmap tool evasion (0x7f.0x0.0x0.0x1) (Host header)
+Localhost SSRFmap tool evasion (0x7f.0x0.0x0.0x1) (Parameter)
+Localhost SSRFmap tool evasion (0x7f.0x0.0x0.0x1) (URI)
+Localhost SSRFmap tool evasion (127.0.0.0) (Host header)
+Localhost SSRFmap tool evasion (127.0.0.0) (Parameter)
+Localhost SSRFmap tool evasion (127.0.0.0) (URI)
+Localhost SSRFmap tool evasion (127.0.1) (Host header)
+Localhost SSRFmap tool evasion (127.0.1) (Parameter)
+Localhost SSRFmap tool evasion (127.0.1) (URI)
+Localhost SSRFmap tool evasion (127.0.1.3) (Host header)
+Localhost SSRFmap tool evasion (127.0.1.3) (Parameter)
+Localhost SSRFmap tool evasion (127.0.1.3) (URI)
+Localhost SSRFmap tool evasion (127.1) (Host header)
+Localhost SSRFmap tool evasion (127.1) (Parameter)
+Localhost SSRFmap tool evasion (127.1) (URI)
+Localhost SSRFmap tool evasion (127.127.127.127) (Host header)
+Localhost SSRFmap tool evasion (127.127.127.127) (Parameter)
+Localhost SSRFmap tool evasion (127.127.127.127) (URI)
+Localhost SSRFmap tool evasion (127.42.42.42) (Host header)
+Localhost SSRFmap tool evasion (127.42.42.42) (Parameter)
+Localhost SSRFmap tool evasion (127.42.42.42) (URI)
+Localhost SSRFmap tool evasion (383.256.256.257) (Host header)
+Localhost SSRFmap tool evasion (383.256.256.257) (Parameter)
+Localhost SSRFmap tool evasion (383.256.256.257) (URI)
+Localhost SSRFmap tool evasion ([::]) (Host header)
+Localhost SSRFmap tool evasion ([::]) (Parameter)
+Localhost SSRFmap tool evasion ([::]) (URI)
+Localhost SSRFmap tool evasion (Enclosed alphanumeric - 127.0.0.1) (Parameter)
+Localhost SSRFmap tool evasion (Enclosed alphanumeric - localhost.me) (Parameter)
+Long Hostname In URI
+Magento CosmicSting XXE
+Microsoft Exchange OneDriveProUtilities GetWacUrl XXE
+Microsoft Exchange ProxyShell Privilege Escalation
+Microsoft Exchange ProxyShell SSRF
+Microsoft Exchange PushSubscriptionRequest SSRF
+Microsoft Exchange RouteComplaint ParseComplaintData XXE
+Microsoft Exchange X-AnonResource-Backend SSRF
+Microsoft Exchange X-BEResource SSRF
+Microsoft SharePoint GetXmlDataFromDataSource SSRF
+Microsoft SharePoint LinkChecker SSRF Attempt
+Mode=debug attempt
+ms-appinstaller:// protocol scheme injection (Header)
+ms-appinstaller:// protocol scheme injection (Parameter)
+Next.js Cache Poisoning (2)
+Next.js SSRF
+Node.js Request Unix domain socket SSRF
+Non-standard Transfer-Encoding header value
+OWA x-www-UTF8-encoded positive validation
+Padding Oracle attack (Padbuster)
+Plist XML entity directive
+Potential SSRF attempt - URL with unusual port
+Python local file include attempt - local_file:// (Header)
+Python local file include attempt - local_file:// (Parameter)
+Request Smuggling Attempt (CR Before CL Header)
+Request Smuggling Attempt (CR Before TE Header)
+Request Smuggling Attempt (LF Before CL Header)
+Request Smuggling Attempt (LF Before TE Header)
+Request Smuggling Attempt (SP/CR after CL)
+Request Smuggling Attempt (TE.0)
+Ruby SAML REXML Parser Attack
+Session Fixation Attempt - 1 (Parameter)
+Session Fixation Attempt - 1 (URI)
+Session Fixation Attempt - 2 (Parameter)
+Session Fixation Attempt - 2 (URI)
+Session Fixation Attempt - 3 (Parameter)
+Session Fixation Attempt - 3 (URI)
+Session Fixation Attempt - 4 (Parameter)
+Session Fixation Attempt - 4 (URI)
+Sitecore HTML Cache Poisoning
+SmartClient downloadWSDL Unauthenticated XXE
+SMB SSRF attempt (UNC) (Parameter)
+smb:// protocol scheme injection (Header)
+smb:// protocol scheme injection (Parameter)
+Solarwinds Web Help Desk Unauthenticated RCE
+SonicWall SMA1000 SSRF
+Spring Framework RFD bypass
+sql_debug=1 attempt
+Squid URL Parsing Confusion Cache Poisoning
+SSRF attempt (10.x.x.x) - Dot-less decimal representation (Host header)
+SSRF attempt (10.x.x.x) - Dot-less decimal representation (Parameter)
+SSRF attempt (10.x.x.x) - Dot-less decimal representation (URI)
+SSRF attempt (10.x.x.x) - Dot-less decimal representation (XML)
+SSRF attempt (127.0.0.1)
+SSRF attempt (127.0.0.1) - Hexadecimal representation (Host header)
+SSRF attempt (127.0.0.1) - Hexadecimal representation (Parameter)
+SSRF attempt (127.0.0.1) - Hexadecimal representation (URI)
+SSRF attempt (127.0.0.1) - Hexadecimal representation (XML)
+SSRF attempt (127.x.x.x) - Dot-less decimal representation (Host header)
+SSRF attempt (127.x.x.x) - Dot-less decimal representation (Parameter)
+SSRF attempt (127.x.x.x) - Dot-less decimal representation (URI)
+SSRF attempt (127.x.x.x) - Dot-less decimal representation (XML)
+SSRF attempt (172.16.x.x) - Dot-less decimal representation (Host header)
+SSRF attempt (172.16.x.x) - Dot-less decimal representation (Parameter)
+SSRF attempt (172.16.x.x) - Dot-less decimal representation (URI)
+SSRF attempt (172.16.x.x) - Dot-less decimal representation (XML)
+SSRF attempt (192.168.x.x) - Dot-less decimal representation (Host header)
+SSRF attempt (192.168.x.x) - Dot-less decimal representation (Parameter)
+SSRF attempt (192.168.x.x) - Dot-less decimal representation (URI)
+SSRF attempt (192.168.x.x) - Dot-less decimal representation (XML)
+SSRF attempt (Alibaba Metadata Server IPv6 format) (Host header)
+SSRF attempt (Alibaba Metadata Server IPv6 format) (Parameter)
+SSRF attempt (Alibaba Metadata Server IPv6 format) (URI)
+SSRF attempt (Alibaba Metadata Server) (Host Header)
+SSRF attempt (Alibaba Metadata Server) (Parameter)
+SSRF attempt (Alibaba Metadata Server) (URI)
+SSRF attempt (Alibaba Metadata Server) - Dot-less decimal representation (Host header)
+SSRF attempt (Alibaba Metadata Server) - Dot-less decimal representation (Parameter)
+SSRF attempt (Alibaba Metadata Server) - Dot-less decimal representation (URI)
+SSRF attempt (Alibaba Metadata Server) - Dot-less decimal with overflow representation (Host header)
+SSRF attempt (Alibaba Metadata Server) - Dot-less decimal with overflow representation (Parameter)
+SSRF attempt (Alibaba Metadata Server) - Dot-less decimal with overflow representation (URI)
+SSRF attempt (Alibaba Metadata Server) - Dot-less hexadecimal representation (Host header)
+SSRF attempt (Alibaba Metadata Server) - Dot-less hexadecimal representation (Parameter)
+SSRF attempt (Alibaba Metadata Server) - Dot-less hexadecimal representation (URI)
+SSRF attempt (Alibaba Metadata Server) - Dotted decimal with overflow representation (Host header)
+SSRF attempt (Alibaba Metadata Server) - Dotted decimal with overflow representation (Parameter)
+SSRF attempt (Alibaba Metadata Server) - Dotted decimal with overflow representation (URI)
+SSRF attempt (Alibaba Metadata Server) - Dotted hexadecimal representation (Host header)
+SSRF attempt (Alibaba Metadata Server) - Dotted hexadecimal representation (Parameter)
+SSRF attempt (Alibaba Metadata Server) - Dotted hexadecimal representation (URI)
+SSRF attempt (Alibaba Metadata Server) - Dotted octal representation (Host header)
+SSRF attempt (Alibaba Metadata Server) - Dotted octal representation (Parameter)
+SSRF attempt (Alibaba Metadata Server) - Dotted octal representation (URI)
+SSRF attempt (Alibaba Metadata Server) - Dotted octal with padding representation (Host header)
+SSRF attempt (Alibaba Metadata Server) - Dotted octal with padding representation (Parameter)
+SSRF attempt (Alibaba Metadata Server) - Dotted octal with padding representation (URI)
+SSRF attempt (Alibaba Metadata Server) - Enclosed alphanumeric representation (Parameter)
+SSRF attempt (AWS Metadata Server Hostname) (Host header)
+SSRF attempt (AWS Metadata Server Hostname) (Parameter)
+SSRF attempt (AWS Metadata Server Hostname) (URI)
+SSRF attempt (AWS Metadata Server IPv6 format) (Host header)
+SSRF attempt (AWS Metadata Server IPv6 format) (Parameter)
+SSRF attempt (AWS Metadata Server IPv6 format) (URI)
+SSRF attempt (AWS Metadata Server) (Host Header)
+SSRF attempt (AWS Metadata Server) (Parameter)
+SSRF attempt (AWS Metadata Server) (URI)
+SSRF attempt (AWS Metadata Server) - Dot-less decimal representation (Host header)
+SSRF attempt (AWS Metadata Server) - Dot-less decimal representation (Parameter)
+SSRF attempt (AWS Metadata Server) - Dot-less decimal representation (URI)
+SSRF attempt (AWS Metadata Server) - Dot-less decimal with overflow representation (Host header)
+SSRF attempt (AWS Metadata Server) - Dot-less decimal with overflow representation (Parameter)
+SSRF attempt (AWS Metadata Server) - Dot-less decimal with overflow representation (URI)
+SSRF attempt (AWS Metadata Server) - Dot-less hexadecimal representation (Host header)
+SSRF attempt (AWS Metadata Server) - Dot-less hexadecimal representation (Parameter)
+SSRF attempt (AWS Metadata Server) - Dot-less hexadecimal representation (URI)
+SSRF attempt (AWS Metadata Server) - Dotted decimal with overflow representation (Host header)
+SSRF attempt (AWS Metadata Server) - Dotted decimal with overflow representation (Parameter)
+SSRF attempt (AWS Metadata Server) - Dotted decimal with overflow representation (URI)
+SSRF attempt (AWS Metadata Server) - Dotted hexadecimal representation (Host header)
+SSRF attempt (AWS Metadata Server) - Dotted hexadecimal representation (Parameter)
+SSRF attempt (AWS Metadata Server) - Dotted hexadecimal representation (URI)
+SSRF attempt (AWS Metadata Server) - Dotted octal representation (Host header)
+SSRF attempt (AWS Metadata Server) - Dotted octal representation (Parameter)
+SSRF attempt (AWS Metadata Server) - Dotted octal representation (URI)
+SSRF attempt (AWS Metadata Server) - Dotted octal with padding representation (Host header)
+SSRF attempt (AWS Metadata Server) - Dotted octal with padding representation (Parameter)
+SSRF attempt (AWS Metadata Server) - Dotted octal with padding representation (URI)
+SSRF attempt (AWS Metadata Server) - Enclosed alphanumeric representation (Parameter)
+SSRF attempt (AWS, Azure, GCE, Digital Ocean Metadata Server IPv6 format ) (Host header)
+SSRF attempt (AWS, Azure, GCE, Digital Ocean Metadata Server IPv6 format ) (Parameter)
+SSRF attempt (AWS, Azure, GCE, Digital Ocean Metadata Server IPv6 format ) (URI)
+SSRF attempt (Docker Host) (Host header)
+SSRF attempt (Docker Host) (Parameter)
+SSRF attempt (Docker Host) (URI)
+SSRF attempt (Google Metadata Server) (Host Header)
+SSRF attempt (Google Metadata Server) (Parameter)
+SSRF attempt (Google Metadata Server) (URI)
+SSRF attempt (Google Metadata Server) - Enclosed alphanumeric lower-case representation (Parameter)
+SSRF attempt (Google Metadata Server) - Enclosed alphanumeric upper-case representation (Parameter)
+SSRF attempt (Kubernetes API) (Host header)
+SSRF attempt (Kubernetes API) (Parameter)
+SSRF attempt (Kubernetes API) (URI)
+SSRF attempt (localh.st)
+SSRF attempt (localh.st) (Host Header)
+SSRF attempt (localhost)
+SSRF attempt (Localhost) (Host Header)
+SSRF attempt (Oracle Metadata Server IPv6 format) (Host header)
+SSRF attempt (Oracle Metadata Server IPv6 format) (Parameter)
+SSRF attempt (Oracle Metadata Server IPv6 format) (URI)
+SSRF attempt (Oracle Metadata Server) (Host Header)
+SSRF attempt (Oracle Metadata Server) (Parameter)
+SSRF attempt (Oracle Metadata Server) (URI)
+SSRF attempt (Oracle Metadata Server) - Dot-less decimal representation (Host header)
+SSRF attempt (Oracle Metadata Server) - Dot-less decimal representation (Parameter)
+SSRF attempt (Oracle Metadata Server) - Dot-less decimal representation (URI)
+SSRF attempt (Oracle Metadata Server) - Dot-less decimal with overflow representation (Host header)
+SSRF attempt (Oracle Metadata Server) - Dot-less decimal with overflow representation (Parameter)
+SSRF attempt (Oracle Metadata Server) - Dot-less decimal with overflow representation (URI)
+SSRF attempt (Oracle Metadata Server) - Dot-less hexadecimal representation (Host header)
+SSRF attempt (Oracle Metadata Server) - Dot-less hexadecimal representation (Parameter)
+SSRF attempt (Oracle Metadata Server) - Dot-less hexadecimal representation (URI)
+SSRF attempt (Oracle Metadata Server) - Dotted decimal with overflow representation (Host header)
+SSRF attempt (Oracle Metadata Server) - Dotted decimal with overflow representation (Parameter)
+SSRF attempt (Oracle Metadata Server) - Dotted decimal with overflow representation (URI)
+SSRF attempt (Oracle Metadata Server) - Dotted hexadecimal representation (Host header)
+SSRF attempt (Oracle Metadata Server) - Dotted hexadecimal representation (Parameter)
+SSRF attempt (Oracle Metadata Server) - Dotted hexadecimal representation (URI)
+SSRF attempt (Oracle Metadata Server) - Dotted octal representation (Host header)
+SSRF attempt (Oracle Metadata Server) - Dotted octal representation (Parameter)
+SSRF attempt (Oracle Metadata Server) - Dotted octal representation (URI)
+SSRF attempt (Oracle Metadata Server) - Dotted octal with padding representation (Host header)
+SSRF attempt (Oracle Metadata Server) - Dotted octal with padding representation (Parameter)
+SSRF attempt (Oracle Metadata Server) - Dotted octal with padding representation (URI)
+SSRF attempt (Oracle Metadata Server) - Enclosed alphanumeric representation (Parameter)
+SSRF attempt (Packetcloud Metadata Server) (Host Header)
+SSRF attempt (Packetcloud Metadata Server) (Parameter)
+SSRF attempt (Packetcloud Metadata Server) (URI)
+SSRF attempt (Packetcloud Metadata Server) - Enclosed alphanumeric lower-case representation (Parameter)
+SSRF attempt (Packetcloud Metadata Server) - Enclosed alphanumeric upper-case representation (Parameter)
+SSRF attempt (Rancher Metadata Server) (Host Header)
+SSRF attempt (Rancher Metadata Server) (Parameter)
+SSRF attempt (Rancher Metadata Server) (URI)
+SSRF Attempt - Double Slash
+SSRF attempt - Local network IP range 10.x.x.x (Parameter)
+SSRF attempt - Local network IP range 10.x.x.x (URI)
+SSRF attempt - Local network IP range 10.x.x.x (XML)
+SSRF attempt - Local network IP range 172.16.x.x (Parameter)
+SSRF attempt - Local network IP range 172.16.x.x (URI)
+SSRF attempt - Local network IP range 172.16.x.x (XML)
+SSRF attempt - Local network IP range 192.168.x.x (Parameter)
+SSRF attempt - Local network IP range 192.168.x.x (URI)
+SSRF attempt - Local network IP range 192.168.x.x (XML)
+SSRF attempt - localhost URL http://0/ (Header)
+SSRF attempt - localhost URL http://0/ (Parameter)
+SSRF attempt - Path Traversal (Header)
+SSRF attempt - Path Traversal (Parameter)
+SSRFmap tool SMB SSRF attempt
+Suspicious URL (.1u.ms domain service) (Header)
+Suspicious URL (.1u.ms domain service) (Parameter)
+Suspicious URL (.1u.ms domain service) (URI)
+Suspicious URL (.dod.network domain service) (Header)
+Suspicious URL (.dod.network domain service) (Parameter)
+Suspicious URL (.dod.network domain service) (URI)
+Suspicious URL (.ip6.name domain service) (Header)
+Suspicious URL (.ip6.name domain service) (Parameter)
+Suspicious URL (.ip6.name domain service) (URI)
+Suspicious URL (.nip.io domain service) (Header)
+Suspicious URL (.nip.io domain service) (Parameter)
+Suspicious URL (.nip.io domain service) (URI)
+Suspicious URL (.sslip.io domain service) (Header)
+Suspicious URL (.sslip.io domain service) (Parameter)
+Suspicious URL (.sslip.io domain service) (URI)
+Suspicious URL (.xip.io domain service) (Header)
+Suspicious URL (.xip.io domain service) (Parameter)
+Suspicious URL (.xip.io domain service) (URI)
+Suspicious URL (localtest.me domain service) (Header)
+Suspicious URL (localtest.me domain service) (Parameter)
+Suspicious URL (localtest.me domain service) (URI)
+Suspicious URL (lvh.me domain service) (Header)
+Suspicious URL (lvh.me domain service) (Parameter)
+Suspicious URL (lvh.me domain service) (URI)
+SysAid ITSM XXE
+SysAid ITSM XXE (2)
+Telerik UI Encryption Keys Disclosure
+Telerik UI for ASP.NET - DLL Upload Attempt
+Trailing Space in Header Name
+Trailing Space in Header Name (First Header)
+Trailing space in Host header value
+TRUfusion Enterprise SSRF
+Unrestricted File Upload on IIS with ASP
+VMware vRealize SSRF (thumbprints)
+VMware Workspace ONE UEM SSRF
+WebLogic Server Core Insecure File Upload - DeploymentService
+WebLogic Server Core Unauthorized File Read - wl_management
+WebSphere Knowledge Center Webfeed External XML Entity
+WordPress Authenticated Open Redirect
+WordPress Download Manager Arbitrary Shortcode Execution
+WordPress Easy PayPal Donation Open Redirect
+WordPress Meta Box Arbitrary File Deletion (2)
+WordPress REST API content injection (GET)
+WordPress REST API content injection (POST 1)
+WordPress REST API content injection (POST 2)
+WordPress Simple Mobile URL Redirect Plugin Cross-Site Request Forgery
+WordPress Uix Shortcodes Plugin Arbitrary Shortcode Execution
+Wordpress User Submitted Posts Open Redirect
+XInclude XXE injection attempt
+XInclude XXE injection attempt (Parameter)
+XML Data Island (Parameter)
+XML External Entity (XXE) injection attempt
+XML External Entity (XXE) injection attempt (Parameter)
+XML External Entity (XXE) injection attempt - Hex Entities
+XML External Entity (XXE) injection attempt - Hex Entities (Parameter)
+XSLT document() remote file include attempt
+XStream DomainSocketNamedPipe Arbitrary File Delete
+XStream DomainSocketNamedPipe Arbitrary File Delete (Parameter)
+Zimbra Collaboration memcache injection
+Zimbra Collaboration Suite SSRF
